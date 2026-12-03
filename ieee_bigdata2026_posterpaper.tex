@@ -34,6 +34,19 @@
     T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
 
 
+% IEEE copyright notice for the arXiv version (add the DOI once the paper is on IEEE Xplore)
+\newcommand\copyrighttext{%
+    \footnotesize \textcopyright\,2026 IEEE. Personal use of this material is permitted.
+    Permission from IEEE must be obtained for all other uses, in any current or future
+    media, including reprinting/republishing this material for advertising or promotional
+    purposes, creating new collective works, for resale or redistribution to servers or
+    lists, or reuse of any copyrighted component of this work in other works.}
+\newcommand\copyrightnotice{%
+    \begin{tikzpicture}[remember picture,overlay]
+        \node[anchor=south,yshift=10pt] at (current page.south) {\fbox{\parbox{\dimexpr\textwidth-\fboxsep-\fboxrule\relax}{\copyrighttext}}};
+    \end{tikzpicture}%
+}
+
 \pdfobjcompresslevel=0
 \pdfminorversion=4
 \hypersetup{pdfcreator={}, pdfproducer={}}
@@ -57,6 +70,7 @@
 \IEEEpubid{\makebox[\columnwidth]{*equal contribution\hfill} \hspace{\columnsep}\makebox[\columnwidth]{ }}
 
 \maketitle
+\copyrightnotice
 
 \begin{abstract}
 \input{sections/0_abstract}
